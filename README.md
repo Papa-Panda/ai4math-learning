@@ -26,8 +26,9 @@ The goal is not to collect papers. It is to become a researcher who can pose a m
 | Day | Topic | Status |
 |-----|-------|--------|
 | 01 | Lean 4 setup + first proofs | ✅ done |
-| 02 | Natural Number Game + Glimpse of Lean | planned |
-| 03–90 | see `curriculum.md` | planned |
+| 02 | Natural Number Game + Glimpse of Lean | ✅ done |
+| 03 | Mathlib project setup + MIL ch. 1 | planned |
+| 04–90 | see `curriculum.md` | planned |
 
 ## Background
 
