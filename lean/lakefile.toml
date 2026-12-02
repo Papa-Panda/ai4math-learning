@@ -1,0 +1,23 @@
+name = "ai4math"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Ai4math"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+# No LICENSE file in this repo yet, so the Mathlib-format copyright-header
+# linter does not apply; re-enable it when a license is chosen.
+# (Plain `linter.style.header` is rejected: the option is defined in Mathlib,
+# so downstream packages must set it with the `weak.` prefix.)
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Ai4math"
