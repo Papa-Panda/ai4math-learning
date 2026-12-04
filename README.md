@@ -29,7 +29,8 @@ The goal is not to collect papers. It is to become a researcher who can pose a m
 | 02 | Natural Number Game + Glimpse of Lean | ✅ done |
 | 03 | Mathlib project setup + MIL ch. 1 | ✅ done |
 | 04 | Logic & propositions as types | ✅ done |
-| 05 | Sets, functions, relations | planned |
+| 05 | Sets, functions, relations | ✅ done |
+| 06 | Topology in Mathlib | planned |
 
 ## Background
 
