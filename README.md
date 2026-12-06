@@ -31,7 +31,8 @@ The goal is not to collect papers. It is to become a researcher who can pose a m
 | 04 | Logic & propositions as types | ✅ done |
 | 05 | Sets, functions, relations | ✅ done |
 | 06 | Topology in Mathlib | ✅ done |
-| 07 | Week 1 retro | planned |
+| 07 | Week 1 retro | ✅ done |
+| 08 | Sequences, limits, filters | planned |
 
 ## Background
 
