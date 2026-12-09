@@ -34,7 +34,8 @@ The goal is not to collect papers. It is to become a researcher who can pose a m
 | 07 | Week 1 retro | ✅ done |
 | 08 | Sequences, limits, filters | ✅ done |
 | 09 | Measure theory in Mathlib | ✅ done |
-| 10 | Differentiation & integration | planned |
+| 10 | Differentiation & integration | ✅ done |
+| 11 | Probability-flavoured formalization | planned |
 
 ## Background
 

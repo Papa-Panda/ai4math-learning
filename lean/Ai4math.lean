@@ -5,3 +5,4 @@ import Ai4math.Day05
 import Ai4math.Day06
 import Ai4math.Day08
 import Ai4math.Day09
+import Ai4math.Day10
